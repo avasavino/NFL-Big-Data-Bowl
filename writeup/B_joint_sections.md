@@ -21,7 +21,7 @@ R² = 0.36. Average pressure rate = 7.0%.
 
 One standard deviation of bend is worth 0.76 points of pressure rate, about **11% more pressures** for a typical lineman. That makes bend about as strong a predictor as draft position, which already reflects everything scouts know about a player. Figure 4 shows the result for every player after evening out the other factors.
 
-Weight and edge share stop mattering once bend is included. Part of why lighter players and edge rushers get more pressure may be that they bend better. That also means our estimate is probably **conservative**. Moreover, teams likely move good benders to the edge, so controlling for edge share removes some of bend's real effect along with the role effect.
+Weight and edge share stop mattering once bend is included. Part of why lighter players and edge rushers get more pressure may be that they bend better. That also means our estimate is probably **conservative** due to the fact that teams likely move good benders to the edge, so controlling for edge share removes some of bend's real effect along with the role effect.
 
 ## 5. Robustness Checks
 
@@ -32,7 +32,7 @@ Weight and edge share stop mattering once bend is included. Part of why lighter 
 
 ## 8. How Teams Could Use It
 
-Bend gives scouts a number for a trait they have only been able to judge by eye. Very defensive lineman already runs the hoop drill, so teams just need to measure the tracking data they already have, further, making it cheap.
+Bend gives scouts a number for a trait they have only been able to judge by eye. Every defensive lineman already runs the hoop drill, so teams just need to measure the tracking data they already have, further, making it cheap.
 
 It is most useful when it **disagrees with where a player is projected to go**. A high-bend prospect projected for day 3 may be worth a closer look, like Cedric Johnson and Javon Solomon. A low-bend prospect projected for round 1 may deserve a second opinion, like Darius Robinson.
 
